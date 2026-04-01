@@ -7,297 +7,297 @@
     <link rel="stylesheet" href="/assets/css/style.css" />
   </head>
   <body>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#media-nota">Média</a>
-      <a href="#maior-idade">Maior de idade</a>
-      <a href="#variavel">Variável</a>
-      <a href="#area-triangulo">Triangulo</a>
-      <a href="#idade-meses">Idade em meses</a>
-      <a href="#desconto-dez-porcento">Desconto</a>
-      <a href="#ano-bissesto">Ano bissesto</a>
-      <a href="#calculadora">Calculadora</a>
-      <a href="#par-impar">Par ou Impar</a>
-      <a href="#temperatura">Temperatura</a>
-      <a href="#imc">IMC</a>
-      <a href="#pos-neg">Positivo ou Negativo</a>
-      <a href="#maior-menor">Maior e menor</a>
-    </nav>
-
-    <section id="home">
-      <h1>Página Inicial</h1>
-    </section>
-    <section id="media-nota">
-      <article class="card">
-        <h2>Cálculo de média</h2>
-        <p>Calcular a média de duas notas</p>
-        <label for="primeiranota">Escolha sua 1° nota</label>
-        <input
-          type="number"
-          name="nota1"
-          id="primeiranota"
-          min="1"
-          max="10"
-          placeholder="Digite sua 1° nota"
-          required
-        />
-        <label for="segundanota">Escolha sua 2° nota</label>
-        <input
-          type="number"
-          name="nota2"
-          id="segundanota"
-          min="1"
-          max="10"
-          placeholder="Digite sua 2° nota"
-          required
-        />
-        <label for="media">Média</label>
-        <input type="number" id="media" disabled />
-        <label for="resultado">Resultado</label>
-        <input type="text" id="resultado" disabled />
-        <button type="button" id="btnCalcularMedia">Calcular</button>
-        <button type="button" id="btnLimparMedia">Limpar</button>
-      </article>
-    </section>
-    <section id="maior-idade">
-      <article class="card">
-        <h2>Calculo de maior-idade</h2>
-        <label for="maiorDeIdadeHTML">Coloque sua idade</label>
-        <input
-          type="number"
-          id="maiorDeIdadeHTML"
-          placeholder="Digite sua idade"
-          required
-        />
-        <label for="resultadoMaiorIdade">Resultado</label>
-        <input type="text" id="resultadoMaiorIdade" disabled />
-        <button type="button" id="btnConferirIdade">Conferir</button>
-        <button type="button" id="btnLimparIdade">Limpar</button>
-      </article>
-    </section>
-    <section id="variavel">
-      <article class="card">
-        <h2>Troca de valores entre variáveis</h2>
-        <label for="var1">Digite um valor</label>
-        <input
-          type="text"
-          id="var1"
-          placeholder="Digite algum valor"
-          required
-        />
-        <label for="var2">Digite outro valor</label>
-        <input
-          type="text"
-          id="var2"
-          placeholder="Digite outro valor"
-          required
-        />
-        <label for="resultado-var">Resultado</label>
-        <input type="text" id="resultado-var" disabled />
-        <button type="button" id="btnTrocarVar">Trocar</button>
-        <button type="button" id="btnLimparVar">Limpar</button>
-      </article>
-    </section>
-    <section id="area-triangulo">
-      <article class="card">
-        <h2>Calcular área do triângulo</h2>
-        <label for="alturaT">Digite a altura</label>
-        <input
-          type="number"
-          id="alturaT"
-          placeholder="Digite a altura do triângulo"
-          required
-        />
-        <label for="baseT">Digite a medida de Base</label>
-        <input
-          type="number"
-          id="baseT"
-          placeholder="Digite a base do triângulo"
-          required
-        />
-        <label for="resultado-triangulo">Resultado</label>
-        <input type="text" id="resultado-triangulo" disabled />
-        <button type="button" id="btnCalcularAreaT">Calcular</button>
-        <button type="button" id="btnLimparAreaT">Limpar</button>
-      </article>
-    </section>
-    <section id="idade-meses">
-      <article class="card">
-        <h2>Calcular sua idade em meses</h2>
-        <label for="idadeNumero">Digite sua idade</label>
-        <input
-          type="number"
-          id="idadeNumero"
-          placeholder="Digite sua idade em número"
-          required
-        />
-        <label for="resultadoIdadeMes">Resultado</label>
-        <input type="text" id="resultadoIdadeMes" disabled />
-        <button type="button" id="btnIdadeMes">Converter</button>
-        <button type="button" id="limparIdadeMes">Limpar</button>
-      </article>
-    </section>
-    <section id="desconto-dez-porcento">
-      <article class="card">
-        <h2>Dar desconto de 10%</h2>
-        <p>
-          Para o desconto ser possível, é necessário que o valor da compra
-          ultrapasse os R$ 100,00
-        </p>
-        <label for="valorCompraPdesconto">Digite o valor da compra</label>
-        <input
-          type="number"
-          id="valorCompraPdesconto"
-          placeholder="Digite o valor da compra"
-          required
-        />
-        <label for="resultadoDoDesconto">Valor após Desconto</label>
-        <input type="text" id="resultadoDoDesconto" disabled />
-        <button type="button" id="btnDesconto">Calcular Desconto</button>
-        <button type="button" id="btnLimparDesconto">Limpar</button>
-      </article>
-    </section>
-    <section id="ano-bissesto">
-      <article class="card">
-        <h2>Calcular se um ano é bissesto</h2>
-        <label for="anoDigitado">Digite um Ano</label>
-        <input
-          type="number"
-          id="anoDigitado"
-          placeholder="Digite um ano"
-          required
-        />
-        <label for="resultadoEbissesto">Resultado</label>
-        <input type="text" id="resultadoEbissesto" disabled />
-        <button type="button" id="btnAnoBissesto">Conferir</button>
-        <button type="button" id="btnLimparBissesto">Limpar</button>
-      </article>
-    </section>
-    <section id="calculadora">
-      <article class="card">
-        <h2>Calculadora Simples</h2>
-        <label for="primeiroNumInserido">Insira um número</label>
-        <input
-          type="number"
-          id="primeiroNumInserido"
-          placeholder="Digite algum número"
-          required
-        />
-        <label for="segundoNumeroInserido">Insira outro número</label>
-        <input
-          type="number"
-          id="segundoNumeroInserido"
-          placeholder="Digite algum número"
-          required
-        />
-        <label for="resultadoDoCalculo">Resultado</label>
-        <input type="text" id="resultadoDoCalculo" disabled />
-        <button type="button" id="btnAdicao">+</button>
-        <button type="button" id="btnSubtracao">-</button>
-        <button type="button" id="btnMultiplicacao">*</button>
-        <button type="button" id="btnDivisao">/</button>
-        <button type="button" id="btnLimparCalculo">Limpar</button>
-      </article>
-    </section>
-    <section id="par-impar">
-      <article class="card">
-        <h2>Descobrir se um número é par ou impar</h2>
-        <label for="numeroInseridoPoI">Digite um número</label>
-        <input
-          type="number"
-          id="numeroInseridoPoI"
-          placeholder="Digite algum número"
-          required
-        />
-        <label for="resultadoParImpar">Resultado</label>
-        <input type="text" id="resultadoParImpar" disabled />
-        <button type="button" id="btnConferirParImpar">Conferir</button>
-        <button type="button" id="btnLimparParImpar">Limpar</button>
-      </article>
-    </section>
-    <section id="temperatura">
-      <article class="card">
-        <h2>Converter Temperatura</h2>
-        <label for="temperaturaInserida">Digite uma temperatura</label>
-        <input
-          type="number"
-          id="temperaturaInserida"
-          placeholder="Digite um temperatura em números, Ex: 22"
-          required
-        />
-        <label for="temperaturaConvertida">Resultado</label>
-        <input type="text" id="temperaturaConvertida" disabled />
-        <button type="button" id="btnConverterParaFahrenheit">
-          Converter em °F
-        </button>
-        <button type="button" id="btnConverterParaCelsius">
-          Converter em °C
-        </button>
-        <button type="button" id="btnLimparTemperatura">Limpar</button>
-      </article>
-    </section>
-    <section id="imc">
-      <article class="card">
-        <h2>Calcular IMC</h2>
-        <label for="pesoInserido">Digite seu peso</label>
-        <input
-          type="number"
-          id="pesoInserido"
-          placeholder="Digite seu peso"
-          required
-        />
-        <label for="alturaInserida">Digite sua altura em Metros</label>
-        <input
-          type="number"
-          id="alturaInserida"
-          placeholder="Digite sua altura em metros, Ex: 1.75"
-          required
-        />
-        <label for="resultadoImc">Resultado</label>
-        <input type="text" id="resultadoImc" disabled />
-        <button type="button" id="btnCalcularImc">Calcular</button>
-        <button type="button" id="btnLimparImc">Limpar</button>
-      </article>
-    </section>
-    <section id="pos-neg">
-      <article class="card">
-        <h2>Ver se um número é positivo ou negativo</h2>
-        <label for="numeroPosNeg">Insira um número</label>
-        <input
-          type="number"
-          id="numeroPosNeg"
-          placeholder="Digite um número"
-          required
-        />
-        <label for="resultadoPosNeg">Resultado</label>
-        <input type="text" id="resultadoPosNeg" disabled />
-        <button type="button" id="btnPosNeg">Conferir</button>
-        <button type="button" id="btnLimparPosNeg">Limpar</button>
-      </article>
-    </section>
-    <section id="maior-menor">
-      <article class="card">
-        <h2>Conferir qual numero é maior e qual é menor</h2>
-        <label for="primeiroNumeroMoM">Digite o primeiro número</label>
-        <input
-          type="number"
-          id="primeiroNumeroMoM"
-          placeholder="Digite algum número"
-          required
-        />
-        <label for="segundoNumeroMoM">Digite o segundo número</label>
-        <input
-          type="number"
-          id="segundoNumeroMoM"
-          placeholder="Digite outro número"
-          required
-        />
-        <label for="resultadoMaiorMenor">Resultado</label>
-        <input type="text" id="resultadoMaiorMenor" disabled />
-        <button type="button" id="btnMaiorMenor">Conferir</button>
-        <button type="button" id="btnLimparMaiorMenor">Limpar</button>
-      </article>
-    </section>
+    <main>
+      <section id="home">
+        <nav>
+          <a href="#home">Home</a>
+          <a href="#media-nota">Média</a>
+          <a href="#maior-idade">Maior de idade</a>
+          <a href="#variavel">Variável</a>
+          <a href="#area-triangulo">Triangulo</a>
+          <a href="#idade-meses">Idade em meses</a>
+          <a href="#desconto-dez-porcento">Desconto</a>
+          <a href="#ano-bissexto">Ano bissexto</a>
+          <a href="#calculadora">Calculadora</a>
+          <a href="#par-impar">Par ou Impar</a>
+          <a href="#temperatura">Temperatura</a>
+          <a href="#imc">IMC</a>
+          <a href="#pos-neg">Positivo ou Negativo</a>
+          <a href="#maior-menor">Maior e menor</a>
+        </nav>
+      </section>
+      <section id="media-nota">
+        <article class="card">
+          <h2>Cálculo de média</h2>
+          <p>Calcular a média de duas notas</p>
+          <label for="primeiranota">Escolha sua 1° nota</label>
+          <input
+            type="number"
+            name="nota1"
+            id="primeiranota"
+            min="1"
+            max="10"
+            placeholder="Digite sua 1° nota"
+            required
+          />
+          <label for="segundanota">Escolha sua 2° nota</label>
+          <input
+            type="number"
+            name="nota2"
+            id="segundanota"
+            min="1"
+            max="10"
+            placeholder="Digite sua 2° nota"
+            required
+          />
+          <label for="media">Média</label>
+          <input type="number" id="media" disabled />
+          <label for="resultado">Resultado</label>
+          <input type="text" id="resultado" disabled />
+          <button type="button" id="btnCalcularMedia">Calcular</button>
+          <button type="button" id="btnLimparMedia">Limpar</button>
+        </article>
+      </section>
+      <section id="maior-idade">
+        <article class="card">
+          <h2>Calculo de maior-idade</h2>
+          <label for="maiorDeIdadeHTML">Coloque sua idade</label>
+          <input
+            type="number"
+            id="maiorDeIdadeHTML"
+            placeholder="Digite sua idade"
+            required
+          />
+          <label for="resultadoMaiorIdade">Resultado</label>
+          <input type="text" id="resultadoMaiorIdade" disabled />
+          <button type="button" id="btnConferirIdade">Conferir</button>
+          <button type="button" id="btnLimparIdade">Limpar</button>
+        </article>
+      </section>
+      <section id="variavel">
+        <article class="card">
+          <h2>Troca de valores entre variáveis</h2>
+          <label for="var1">Digite um valor</label>
+          <input
+            type="text"
+            id="var1"
+            placeholder="Digite algum valor"
+            required
+          />
+          <label for="var2">Digite outro valor</label>
+          <input
+            type="text"
+            id="var2"
+            placeholder="Digite outro valor"
+            required
+          />
+          <label for="resultado-var">Resultado</label>
+          <input type="text" id="resultado-var" disabled />
+          <button type="button" id="btnTrocarVar">Trocar</button>
+          <button type="button" id="btnLimparVar">Limpar</button>
+        </article>
+      </section>
+      <section id="area-triangulo">
+        <article class="card">
+          <h2>Calcular área do triângulo</h2>
+          <label for="alturaT">Digite a altura</label>
+          <input
+            type="number"
+            id="alturaT"
+            placeholder="Digite a altura do triângulo"
+            required
+          />
+          <label for="baseT">Digite a medida de Base</label>
+          <input
+            type="number"
+            id="baseT"
+            placeholder="Digite a base do triângulo"
+            required
+          />
+          <label for="resultado-triangulo">Resultado</label>
+          <input type="text" id="resultado-triangulo" disabled />
+          <button type="button" id="btnCalcularAreaT">Calcular</button>
+          <button type="button" id="btnLimparAreaT">Limpar</button>
+        </article>
+      </section>
+      <section id="idade-meses">
+        <article class="card">
+          <h2>Calcular sua idade em meses</h2>
+          <label for="idadeNumero">Digite sua idade</label>
+          <input
+            type="number"
+            id="idadeNumero"
+            placeholder="Digite sua idade em número"
+            required
+          />
+          <label for="resultadoIdadeMes">Resultado</label>
+          <input type="text" id="resultadoIdadeMes" disabled />
+          <button type="button" id="btnIdadeMes">Converter</button>
+          <button type="button" id="btnlimparIdadeMes">Limpar</button>
+        </article>
+      </section>
+      <section id="desconto-dez-porcento">
+        <article class="card">
+          <h2>Dar desconto de 10%</h2>
+          <p>
+            Para o desconto ser possível, é necessário que o valor da compra
+            ultrapasse os R$ 100,00
+          </p>
+          <label for="valorCompraPdesconto">Digite o valor da compra</label>
+          <input
+            type="number"
+            id="valorCompraPdesconto"
+            placeholder="Digite o valor da compra"
+            required
+          />
+          <label for="resultadoDoDesconto">Valor após Desconto</label>
+          <input type="text" id="resultadoDoDesconto" disabled />
+          <button type="button" id="btnDesconto">Calcular Desconto</button>
+          <button type="button" id="btnLimparDesconto">Limpar</button>
+        </article>
+      </section>
+      <section id="ano-bissexto">
+        <article class="card">
+          <h2>Calcular se um ano é bissexto</h2>
+          <label for="anoDigitado">Digite um Ano</label>
+          <input
+            type="number"
+            id="anoDigitado"
+            placeholder="Digite um ano"
+            required
+          />
+          <label for="resultadoEbissexto">Resultado</label>
+          <input type="text" id="resultadoEbissexto" disabled />
+          <button type="button" id="btnAnoBissexto">Conferir</button>
+          <button type="button" id="btnLimparBissexto">Limpar</button>
+        </article>
+      </section>
+      <section id="calculadora">
+        <article class="card">
+          <h2>Calculadora Simples</h2>
+          <label for="primeiroNumInserido">Insira um número</label>
+          <input
+            type="number"
+            id="primeiroNumInserido"
+            placeholder="Digite algum número"
+            required
+          />
+          <label for="segundoNumeroInserido">Insira outro número</label>
+          <input
+            type="number"
+            id="segundoNumeroInserido"
+            placeholder="Digite algum número"
+            required
+          />
+          <label for="resultadoDoCalculo">Resultado</label>
+          <input type="text" id="resultadoDoCalculo" disabled />
+          <button type="button" id="btnAdicao">+</button>
+          <button type="button" id="btnSubtracao">-</button>
+          <button type="button" id="btnMultiplicacao">*</button>
+          <button type="button" id="btnDivisao">/</button>
+          <button type="button" id="btnLimparCalculo">C</button>
+        </article>
+      </section>
+      <section id="par-impar">
+        <article class="card">
+          <h2>Descobrir se um número é par ou impar</h2>
+          <label for="numeroInseridoPoI">Digite um número</label>
+          <input
+            type="number"
+            id="numeroInseridoPoI"
+            placeholder="Digite algum número"
+            required
+          />
+          <label for="resultadoParImpar">Resultado</label>
+          <input type="text" id="resultadoParImpar" disabled />
+          <button type="button" id="btnConferirParImpar">Conferir</button>
+          <button type="button" id="btnLimparParImpar">Limpar</button>
+        </article>
+      </section>
+      <section id="temperatura">
+        <article class="card">
+          <h2>Converter Temperatura</h2>
+          <label for="temperaturaInserida">Digite uma temperatura</label>
+          <input
+            type="number"
+            id="temperaturaInserida"
+            placeholder="Digite um temperatura em números, Ex: 22"
+            required
+          />
+          <label for="temperaturaConvertida">Resultado</label>
+          <input type="text" id="temperaturaConvertida" disabled />
+          <button type="button" id="btnConverterParaFahrenheit">
+            Converter em °F
+          </button>
+          <button type="button" id="btnConverterParaCelsius">
+            Converter em °C
+          </button>
+          <button type="button" id="btnLimparTemperatura">Limpar</button>
+        </article>
+      </section>
+      <section id="imc">
+        <article class="card">
+          <h2>Calcular IMC</h2>
+          <label for="pesoInserido">Digite seu peso</label>
+          <input
+            type="number"
+            id="pesoInserido"
+            placeholder="Digite seu peso"
+            required
+          />
+          <label for="alturaInserida">Digite sua altura em Metros</label>
+          <input
+            type="number"
+            id="alturaInserida"
+            placeholder="Digite sua altura em metros, Ex: 1.75"
+            required
+          />
+          <label for="resultadoImc">Resultado</label>
+          <input type="text" id="resultadoImc" disabled />
+          <button type="button" id="btnCalcularImc">Calcular</button>
+          <button type="button" id="btnLimparImc">Limpar</button>
+        </article>
+      </section>
+      <section id="pos-neg">
+        <article class="card">
+          <h2>Ver se um número é positivo ou negativo</h2>
+          <label for="numeroPosNeg">Insira um número</label>
+          <input
+            type="number"
+            id="numeroPosNeg"
+            placeholder="Digite um número"
+            required
+          />
+          <label for="resultadoPosNeg">Resultado</label>
+          <input type="text" id="resultadoPosNeg" disabled />
+          <button type="button" id="btnPosNeg">Conferir</button>
+          <button type="button" id="btnLimparPosNeg">Limpar</button>
+        </article>
+      </section>
+      <section id="maior-menor">
+        <article class="card">
+          <h2>Conferir qual numero é maior e qual é menor</h2>
+          <label for="primeiroNumeroMoM">Digite o primeiro número</label>
+          <input
+            type="number"
+            id="primeiroNumeroMoM"
+            placeholder="Digite algum número"
+            required
+          />
+          <label for="segundoNumeroMoM">Digite o segundo número</label>
+          <input
+            type="number"
+            id="segundoNumeroMoM"
+            placeholder="Digite outro número"
+            required
+          />
+          <label for="resultadoMaiorMenor">Resultado</label>
+          <input type="text" id="resultadoMaiorMenor" disabled />
+          <button type="button" id="btnMaiorMenor">Conferir</button>
+          <button type="button" id="btnLimparMaiorMenor">Limpar</button>
+        </article>
+      </section>
+    </main>
     <script src="/assets/js/index.js"></script>
   </body>
 </html>
