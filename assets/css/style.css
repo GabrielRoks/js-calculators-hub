@@ -28,6 +28,10 @@ main {
   margin: 0 auto;
 }
 
+.home {
+  display: flex;
+}
+
 .content {
   display: flex;
   flex-direction: column;
